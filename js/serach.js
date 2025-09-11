@@ -20,7 +20,7 @@ document.getElementById("searchform").addEventListener('submit', async function(
         }
         const dados = await response.json();
 
-        console.log("Dados recebidos do nosso servidor:", dados);
+        //console.log("Dados recebidos do nosso servidor:", dados);
 
         resultadosContainer.innerHTML = '';
 
@@ -48,4 +48,5 @@ document.getElementById("searchform").addEventListener('submit', async function(
         console.error("Falha ao buscar os dados:", error);
         resultadosContainer.innerHTML = '<p>Ocorreu um erro ao buscar. Tente novamente.</p>';
     }
+
 });

@@ -101,6 +101,7 @@ body {
   padding: 20px;
   height: 9vh;
   background-color: #141414;
+  display: none;
 }
 
 main.principal {
